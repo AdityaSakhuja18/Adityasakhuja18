@@ -13,17 +13,6 @@
 
 ---
 
-<h2 align="center">🚀 Projects</h2>
-
-<p align="center"><i>Each project has its own README with the findings, the cleaning steps and the limits.</i></p>
-
-- 🌾 **[UP Mandi Price Intelligence](https://github.com/AdityaSakhuja18/Agricultural-Commodity-Price-Analysis)**: daily crop prices from 21 markets in Uttar Pradesh. Python, SQL Server, 13 SQL analyses, ANOVA and baseline tests, Power BI. *Found that Wheat varies 5.5% month to month against 43% to 45% for vegetables, and that last year's seasonal pattern lost to "last month's price" for all 6 crops.*
-- 🛒 **[E-Commerce Business Intelligence & AI Analyst](https://github.com/AdityaSakhuja18/AI-Powered-E-Commerce-BI-Analytics)**: about 99K Olist orders. Python ETL, MySQL, 15 SQL analyses, Power BI, Streamlit, Gemini function calling. *Found that only 3.00% of customers reorder and that review scores fall from 4.29 to 1.70 when delivery is 8+ days late.*
-
-📌 More work is in my [pinned repositories](https://github.com/AdityaSakhuja18?tab=repositories).
-
----
-
 <h2 align="center">🛠️ Skills &amp; Tools</h2>
 
 <p align="center">
