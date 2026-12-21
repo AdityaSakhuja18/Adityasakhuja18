@@ -5,7 +5,7 @@
 
 <p>I turn raw data into clear business decisions:<br><b>clean it, query it, test it, and show it in dashboards.</b></p>
 
-<p>📍 Raipur, India &nbsp;·&nbsp; ✅ Open to relocate &nbsp;·&nbsp; 🔎 Looking for full-time Data Analyst roles</p>
+<p>📍 Raipur, India &nbsp;·&nbsp; ✅ Open to relocate anywhere &nbsp;·&nbsp; 🔎 Looking for full-time data roles</p>
 
 <img src="https://komarev.com/ghpvc/?username=adityasakhuja18&label=Profile%20views&color=0e75b6&style=flat" />
 
@@ -77,7 +77,8 @@
 <h2 align="center">🎯 Currently</h2>
 
 <p align="center">
-  🔭 Looking for a <b>Data Analyst</b> role (Delhi NCR, Bangalore or remote)<br>
+  🚀 Ready to start as a <b>Data Analyst</b>, <b>Business Analyst</b>, <b>SQL / BI Analyst</b> or in any related data role<br>
+  🌍 Open to <b>any location in India</b>: ready to relocate, or work remotely<br>
   📚 Practising SQL, Power BI and statistics on real public datasets
 </p>
 
@@ -94,7 +95,9 @@
 <h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://linkedin.com/in/aditya-sakhuja-508b33274"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/aditya-sakhuja-508b33274"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="35"/></a>
+  &nbsp;
+  <a href="mailto:sakhujaaditya56@gmail.com"><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" height="35"/></a>
 </p>
 
 <p align="center">
