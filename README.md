@@ -7,32 +7,20 @@
 
 <img src="https://komarev.com/ghpvc/?username=adityasakhuja18&label=Profile%20views&color=0e75b6&style=flat" />
 
-<p>📍 Raipur, India &nbsp;|&nbsp; 🔎 Open to full-time Data Analyst roles</p>
+<p>📍 Raipur, India &nbsp;|&nbsp; 🔎 Open to full-time Data Analyst roles &nbsp;|&nbsp; ✅ Open to relocate</p>
 
 </div>
 
 ---
 
-<h2 align="center">🚀 Featured Projects</h2>
+<h2 align="center">🚀 Projects</h2>
 
-<table align="center">
-  <tr>
-    <th width="50%">🛒 <a href="https://github.com/AdityaSakhuja18/AI-Powered-E-Commerce-BI-Analytics">E-Commerce Business Intelligence &amp; AI Analyst</a></th>
-    <th width="50%">🌾 <a href="https://github.com/AdityaSakhuja18/Agricultural-Commodity-Price-Analysis">UP Mandi Price Intelligence</a></th>
-  </tr>
-  <tr>
-    <td align="center" valign="top">About 100K Olist orders, from raw CSVs to a dashboard and an assistant that answers business questions.</td>
-    <td align="center" valign="top">Daily crop prices from 21 markets in Uttar Pradesh, to find stable crops, the best time to sell, and price differences.</td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><b>Found:</b> only <b>3.00%</b> of customers reorder, and review scores fall from <b>4.29</b> to <b>1.70</b> when delivery is 8+ days late.</td>
-    <td align="center" valign="top"><b>Found:</b> Wheat varies <b>5.5%</b> month to month, vegetables <b>43% to 45%</b>, and last year's seasonal pattern lost to "last month's price" for all 6 crops.</td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">Python ETL · MySQL · 15 SQL analyses · Power BI · Streamlit · Gemini API (function calling)</td>
-    <td align="center" valign="top">Python cleaning · SQL Server · 13 SQL analyses · ANOVA and baseline tests · Power BI</td>
-  </tr>
-</table>
+<p align="center"><i>Each project has its own README with the findings, the cleaning steps and the limits.</i></p>
+
+- 🌾 **[UP Mandi Price Intelligence](https://github.com/AdityaSakhuja18/Agricultural-Commodity-Price-Analysis)**: daily crop prices from 21 markets in Uttar Pradesh. Python, SQL Server, 13 SQL analyses, ANOVA and baseline tests, Power BI. *Found that Wheat varies 5.5% month to month against 43% to 45% for vegetables, and that last year's seasonal pattern lost to "last month's price" for all 6 crops.*
+- 🛒 **[E-Commerce Business Intelligence & AI Analyst](https://github.com/AdityaSakhuja18/AI-Powered-E-Commerce-BI-Analytics)**: about 99K Olist orders. Python ETL, MySQL, 15 SQL analyses, Power BI, Streamlit, Gemini function calling. *Found that only 3.00% of customers reorder and that review scores fall from 4.29 to 1.70 when delivery is 8+ days late.*
+
+📌 More work is in my [pinned repositories](https://github.com/AdityaSakhuja18?tab=repositories).
 
 ---
 
@@ -58,7 +46,7 @@
   📊 <b>BI:</b> Power BI (DAX, Power Query, data modelling), Tableau<br>
   🐍 <b>Python:</b> pandas, NumPy, Matplotlib, SciPy (ANOVA, non-parametric tests)<br>
   🔄 <b>ETL:</b> cleaning, validation and a re-runnable load pipeline into SQL databases<br>
-  🤖 <b>LLM:</b> Gemini API with function calling over read-only SQL tools, so answers come only from the database
+  🤖 <b>LLM:</b> Gemini API with function calling over read-only SQL tools
 </p>
 
 ---
@@ -66,9 +54,9 @@
 <h2 align="center">💼 Experience</h2>
 
 <p align="center">
-  <b>Data Analyst Trainee, Shyama Telecom</b> (Nov 2025 to Jan 2026)<br>
-  Validated telecom data for 300+ Gram Panchayats, cleaned 5,000+ records,<br>
-  and automated weekly KPI reports, cutting reporting time by 30%.
+  <b>MIS Executive Intern, Shyama Telecom</b> (Nov 2025 to Apr 2026)<br>
+  Maintained and validated location data (latitude and longitude) for Gram Panchayats<br>
+  under fibre-laying projects in MS Excel, and prepared the weekly progress report.
 </p>
 
 ---
